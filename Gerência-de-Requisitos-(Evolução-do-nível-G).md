@@ -6,12 +6,13 @@ Resultados Esperados da Gerência de Requisitos:
 * Estudo dos requisitos é obtido feito pelo grupo através de reuniões tanto presenciais no campus Ifes Serra quanto a distância através das ferramentas Google drive e Github.
 
 
-GRE 2. Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+**GRE 2.** Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+* Os requisitos são classificados de acordo com suas prioridades, variando de: baixa, média e alta.
 
-GRE 3. A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
+**GRE 3.** A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
 
-GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
+**GRE 4.** Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
 
-GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.
+**GRE 5.** Mudanças nos requisitos são gerenciadas ao longo do projeto.
 
 
