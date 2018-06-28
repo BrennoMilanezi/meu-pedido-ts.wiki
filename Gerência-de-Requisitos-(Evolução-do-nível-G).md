@@ -2,7 +2,7 @@
 
 Resultados Esperados da Gerência de Requisitos:
 
-GRE 1.##  O entendimento dos requisitos é obtido junto aos fornecedores de requisitos;
+**GRE 1.** O entendimento dos requisitos é obtido junto aos fornecedores de requisitos;
 * Estudo dos requisitos é obtido feito pelo grupo através de reuniões tanto presenciais no campus Ifes Serra quanto a distância através das ferramentas Google drive e Github.
 
 
